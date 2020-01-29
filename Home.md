@@ -10,3 +10,7 @@ Various notes to self...
 7. Move encounters to their actual location via QGIS
 8. Change the duty_map for chests if necessary
 9. Add trash drops
+
+# How to add new Beast Tribe
+1. Add currency to immaterials (name, icon).
+2. Add beast tribe to beast_tribes (name, currency).
