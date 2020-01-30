@@ -4,7 +4,7 @@ Various notes to self...
 1. Add duty name at appropriate location via QGIS (insert into duties)
 2. Extract duty map and georeference it
 3. Create tiles for the dungeon using QGIS 2' QTiles; take dungeon name, make lower case, remove spaces, append difficulty if needed
-4. Add duty map extents to duty_maps_t
+4. Add duty map extents to duty_maps_t (use extent2sql-duty.exe)
 5. Run the Molestone for it
 6. Move encounters to their actual location via QGIS
 7. Change the duty_map for chests if necessary
