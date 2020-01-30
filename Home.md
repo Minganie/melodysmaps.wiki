@@ -2,6 +2,7 @@ Various notes to self...
 
 # How to add new duties
 1. Add duty name at appropriate location via QGIS (insert into duties)
+2. Add duty mode, lid, etc to duties_each via QGIS
 2. Extract duty map and georeference it
 3. Create tiles for the dungeon using QGIS 2' QTiles; take dungeon name, make lower case, remove spaces, append difficulty if needed
 4. Add duty map extents to duty_maps_t (use extent2sql-duty.exe)
