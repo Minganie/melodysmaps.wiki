@@ -14,3 +14,21 @@ Various notes to self...
 # How to add new Beast Tribe
 1. Add currency to immaterials (name, icon).
 2. Add beast tribe to beast_tribes (name, currency).
+
+# What to do for new patch
+1. Add beast tribe if applicable
+2. Add new allagan tomestone to immaterials
+3. Add new items
+4. Add new quests
+5. Add new duties
+6. Add new recipes
+7. Add new shops
+8. Add reputation restrictions for shops
+
+# What to do for new expansion
+1. Add new continent map
+2. Add new zone maps
+3. Draw gathering locations
+4. Add new hunt mobs
+5. Add fishing data
+6. Do patch checklist
